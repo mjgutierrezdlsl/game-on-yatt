@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://f635s7aprg5k"]
+
+[ext_resource type="Texture2D" uid="uid://cgfehwrqc2mga" path="res://assets/monochrome_tilemap_transparent_packed.png" id="1_hpvv5"]
+[ext_resource type="Script" uid="uid://ckmaj64wgq2xm" path="res://scripts/door.gd" id="1_uvdjg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uvdjg"]
+atlas = ExtResource("1_hpvv5")
+region = Rect2(256, 32, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hpvv5"]
+atlas = ExtResource("1_hpvv5")
+region = Rect2(304, 32, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_jo2ii"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uvdjg")
+}],
+"loop": 0,
+"name": &"closed",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hpvv5")
+}],
+"loop": 1,
+"name": &"open",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jo2ii"]
+size = Vector2(14, 15)
+
+[node name="Door" type="Area2D" unique_id=1367254289]
+script = ExtResource("1_uvdjg")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=354500922]
+position = Vector2(0, -8)
+sprite_frames = SubResource("SpriteFrames_jo2ii")
+animation = &"closed"
+autoplay = "closed"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=25534338]
+position = Vector2(0, -7.5)
+shape = SubResource("RectangleShape2D_jo2ii")

@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cgfehwrqc2mga" path="res://assets/monochrome_tilemap_transparent_packed.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://bp10l222inmmd" path="res://scripts/player.gd" id="1_g2els"]
+[ext_resource type="PackedScene" uid="uid://ciqy60qbh3xnq" path="res://scenes/player_token.tscn" id="2_qhqgy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
 atlas = ExtResource("1_3vyb7")
@@ -50,6 +51,7 @@ height = 10.0
 
 [node name="Player" type="CharacterBody2D" unique_id=164800774]
 script = ExtResource("1_g2els")
+token = ExtResource("2_qhqgy")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1268397136]
 position = Vector2(0, -8)

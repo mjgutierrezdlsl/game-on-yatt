@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
-
+@export var token:PackedScene
 
 const SPEED = 120.0
 const JUMP_VELOCITY = -300.0
@@ -36,3 +36,8 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 
 	move_and_slide()
+	
+	if Input.is_action_just_pressed("spawn_token"):
+		var pt := token.instantiate()
+		add_sibling(pt)
+		pt.global_position = position

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ciqy60qbh3xnq"]
+
+[ext_resource type="Texture2D" uid="uid://cgfehwrqc2mga" path="res://assets/monochrome_tilemap_transparent_packed.png" id="1_23v8v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_23v8v"]
+size = Vector2(8, 10)
+
+[node name="PlayerToken" type="StaticBody2D" unique_id=248793988]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1038086251]
+position = Vector2(0, -8)
+texture = ExtResource("1_23v8v")
+region_enabled = true
+region_rect = Rect2(80, 192, 16, 16)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1414811566]
+position = Vector2(0, -5)
+shape = SubResource("RectangleShape2D_23v8v")

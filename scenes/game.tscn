@@ -455,7 +455,4 @@ position = Vector2(295, 16)
 [node name="GameManager" type="Node" parent="." unique_id=1816722912 node_paths=PackedStringArray("triggers")]
 unique_name_in_owner = true
 script = ExtResource("6_p57ef")
-triggers = [NodePath("../Trigger"), NodePath("../Trigger2")]
-
-[node name="Trigger2" parent="." unique_id=2009234790 instance=ExtResource("4_lbhrr")]
-position = Vector2(214, 16)
+triggers = [NodePath("../Trigger")]
